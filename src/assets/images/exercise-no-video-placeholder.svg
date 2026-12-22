@@ -1,0 +1,35 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="No exercise video available">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16213e"/>
+      <stop offset="55%" stop-color="#1b2a4a"/>
+      <stop offset="100%" stop-color="#2d53eb"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#bg)"/>
+
+  <!-- زخارف دائرية خفيفة بالخلفية -->
+  <circle cx="520" cy="70" r="120" fill="url(#ring)"/>
+  <circle cx="60" cy="360" r="150" fill="url(#ring)"/>
+
+  <!-- أيقونة دمبل (بار حديد) بمنتصف البطاقة -->
+  <g transform="translate(300,182)" stroke="#ffffff" stroke-opacity="0.85" stroke-width="10" stroke-linecap="round" fill="none">
+    <line x1="-95" y1="0" x2="95" y2="0"/>
+    <rect x="-135" y="-34" width="34" height="68" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="none"/>
+    <rect x="101" y="-34" width="34" height="68" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="none"/>
+    <rect x="-116" y="-22" width="16" height="44" rx="4" fill="#16213e" stroke="none"/>
+    <rect x="120" y="-22" width="16" height="44" rx="4" fill="#16213e" stroke="none"/>
+  </g>
+
+  <text x="300" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" fill-opacity="0.92">
+    No Video Available
+  </text>
+  <text x="300" y="290" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" fill-opacity="0.6">
+    Your coach hasn't attached a demo video for this exercise
+  </text>
+</svg>

@@ -1,0 +1,16 @@
+node_modules/
+build/
+coverage/
+.env*
+!.env.example
+*.log
+*.sqlite3
+*.pem
+*.key
+**/db-backend-real.json
+.DS_Store
+.vscode/
+.idea/
+
+*.rar
+*.zip
